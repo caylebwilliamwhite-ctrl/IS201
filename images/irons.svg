@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of three cavity-back golf irons and a ball">
+  <rect width="400" height="300" rx="18" fill="#eef5ea"/>
+  <g stroke-linecap="round">
+    <line x1="110" y1="30" x2="150" y2="230" stroke="#5d6d7e" stroke-width="7"/>
+    <line x1="200" y1="25" x2="200" y2="230" stroke="#5d6d7e" stroke-width="7"/>
+    <line x1="290" y1="30" x2="250" y2="230" stroke="#5d6d7e" stroke-width="7"/>
+    <line x1="110" y1="30" x2="118" y2="70" stroke="#1b1b1b" stroke-width="11"/>
+    <line x1="200" y1="25" x2="200" y2="66" stroke="#1b1b1b" stroke-width="11"/>
+    <line x1="290" y1="30" x2="282" y2="70" stroke="#1b1b1b" stroke-width="11"/>
+  </g>
+  <g fill="#b0bec5" stroke="#78909c" stroke-width="3">
+    <path d="M130 225 L182 232 L178 262 L122 252 Z"/>
+    <path d="M178 226 L232 226 L234 258 L176 258 Z"/>
+    <path d="M220 232 L272 225 L280 252 L224 262 Z"/>
+  </g>
+  <g fill="#90a4ae">
+    <rect x="186" y="234" width="38" height="16" rx="4"/>
+  </g>
+  <circle cx="320" cy="255" r="16" fill="#ffffff" stroke="#cfd8dc" stroke-width="2"/>
+  <g fill="#e0e6e9"><circle cx="314" cy="250" r="2"/><circle cx="322" cy="248" r="2"/><circle cx="326" cy="256" r="2"/><circle cx="317" cy="259" r="2"/></g>
+</svg>
